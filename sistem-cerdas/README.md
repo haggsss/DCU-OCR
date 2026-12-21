@@ -13,6 +13,15 @@ Total 3.000 dokumen:
 - 1.000 PDF Digital
 - 1.000 PDF Simulasi Tulisan Tangan
 
+## Pembagian Dataset
+Dataset dibagi menjadi:
+- Training: 700 dokumen per format
+- Validation: 150 dokumen per format
+- Testing: 150 dokumen per format
+
+## Proses Training
+Model dilatih menggunakan arsitektur CRNN-BiLSTM-CTC dengan Google Colab dan GPU NVIDIA Tesla T4 selama 10 epoch.
+
 ## Hasil Evaluasi
 - Exact Accuracy: 95,03%
 - Character Error Rate (CER): 0,0169
