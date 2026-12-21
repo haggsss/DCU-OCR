@@ -1,10 +1,11 @@
+
 # Sistem Cerdas DCU OCR/HTR
 
-## Deskripsi
-Sistem ini dikembangkan untuk digitalisasi formulir Daily Check Up (DCU) menggunakan teknologi OCR dan HTR.
+## Deskripsi Proyek
+Sistem Cerdas DCU OCR/HTR merupakan bagian dari proyek Capstone yang bertujuan untuk melakukan digitalisasi formulir Daily Check Up (DCU) menggunakan teknologi Optical Character Recognition (OCR) dan Handwritten Text Recognition (HTR).
 
-## Metode Model
-CRNN-BiLSTM-CTC digunakan untuk mengenali teks pada dokumen digital dan simulasi tulisan tangan.
+## Teknologi
+Model pengenalan teks yang digunakan adalah CRNN-BiLSTM-CTC.
 
 ## Dataset
 Total 3.000 dokumen:
@@ -12,18 +13,27 @@ Total 3.000 dokumen:
 - 1.000 PDF Digital
 - 1.000 PDF Simulasi Tulisan Tangan
 
-## Tahapan Sistem
+## Hasil Evaluasi
+- Exact Accuracy: 95,03%
+- Character Error Rate (CER): 0,0169
+
+## Struktur Repository
+- `dataset/` — dokumentasi dataset
+- `models/` — dokumentasi model
+- `notebooks/` — notebook eksperimen Google Colab
+- `results/` — hasil evaluasi
+- `src/` — source code sistem
+- `tools/` — tools dan library
+- `docs/` — dokumentasi sistem
+
+## Alur Sistem
 1. Input dataset
 2. Pengelolaan data
 3. Persiapan dokumen
 4. Preprocessing citra
 5. Training model
-6. Pengujian data
-7. Evaluasi model
+6. Pengujian
+7. Evaluasi
 
-## Hasil Evaluasi
-- Exact Accuracy: 95,03%
-- CER: 0,0169
-
-## Tools
-Python, Google Colab, PyTorch, OpenCV.
+## Catatan
+Evaluasi dilakukan pada tingkat crop/field, bukan keseluruhan formulir. Hasil pengenalan tetap memerlukan verifikasi manusia.
